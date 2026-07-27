@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: block;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.container {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #16213e;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.scoreboard {
+    margin-bottom: 30px;
+}
+
+.team-section {
+    background-color: #0f3460;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.team-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.score {
+    font-size: 72px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    background-color: #1a1a2e;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    min-width: 120px;
+}
+
+.buttons {
+    display: block;
+}
+
+.buttons button {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.buttons button:hover {
+    background-color: #d4384f;
+}
+
+.reset-section {
+    text-align: center;
+}
+
+.reset-btn {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.reset-btn:hover {
+    background-color: #d4384f;
+}
+
